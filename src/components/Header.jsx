@@ -37,30 +37,32 @@ export default function Header({
           ))}
         </nav>
 
-        <button
-          className="theme-toggle"
-          type="button"
-          onClick={() => setTheme((current) => (current === "light" ? "dark" : "light"))}
-          aria-label={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
-          title={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
-        >
-          <span aria-hidden="true">{theme === "light" ? "☾" : "☀"}</span>
-          <span className="theme-toggle-label">{theme === "light" ? "Dark" : "Light"}</span>
-        </button>
+        <div className="nav-actions">
+          <button
+            className="theme-toggle"
+            type="button"
+            onClick={() => setTheme((current) => (current === "light" ? "dark" : "light"))}
+            aria-label={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
+            title={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
+          >
+            <span aria-hidden="true">{theme === "light" ? "☾" : "☀"}</span>
+            <span className="theme-toggle-label">{theme === "light" ? "Dark" : "Light"}</span>
+          </button>
 
-        <a className="nav-contact" href="#contact">
-          Let's connect ↗
-        </a>
+          <a className="nav-contact" href="#contact">
+            Let's connect ↗
+          </a>
 
-        <button
-          className="menu-button"
-          type="button"
-          aria-label={menuOpen ? "Close menu" : "Open menu"}
-          aria-expanded={menuOpen}
-          onClick={() => setMenuOpen((open) => !open)}
-        >
-          {menuOpen ? "×" : "☰"}
-        </button>
+          <button
+            className="menu-button"
+            type="button"
+            aria-label={menuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={menuOpen}
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            {menuOpen ? "×" : "☰"}
+          </button>
+        </div>
       </div>
     </header>
   );

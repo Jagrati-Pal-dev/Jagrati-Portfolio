@@ -55,6 +55,10 @@
           @apply [display:flex] [align-items:center] [justify-content:space-between] [gap:28px] [height:100%];
         }
 
+        .nav-actions {
+          @apply [display:flex] [align-items:center] [gap:12px] [flex-shrink:0];
+        }
+
         .logo {
           @apply [flex-shrink:0] [color:var(--ink)] [font-family:"Manrope",_sans-serif] [font-size:25px] [font-weight:800] [letter-spacing:-1.7px];
         }
