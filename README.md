@@ -4,6 +4,8 @@ A responsive personal portfolio built with HTML, Tailwind CSS, JavaScript, and
 React. Vite is used to run the local development server and create production
 builds.
 
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+
 ## Run locally
 
 ```sh
